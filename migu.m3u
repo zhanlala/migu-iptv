@@ -1,0 +1,89 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="至臻视界4K" tvg-logo="https://epg.112114.xyz/logo/%E8%87%B3%E8%87%BB%E8%A7%86%E7%95%8C4K.png" group-title="咪咕",至臻视界4K
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪视界4K" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C4K.png" group-title="咪咕",咪视界4K
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪视界3D" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕",咪视界3D
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000027638&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://epg.112114.xyz/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png" group-title="咪咕",睛彩竞技
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://epg.112114.xyz/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png" group-title="咪咕",睛彩篮球
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://epg.112114.xyz/logo/%E7%9D%9B%E5%BD%A9%E9%9D%92%E5%B0%91.png" group-title="咪咕",睛彩青少
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="睛彩广场舞" tvg-logo="https://epg.112114.xyz/logo/%E7%9D%9B%E5%BD%A9%E5%B9%BF%E5%9C%BA%E8%88%9E.png" group-title="咪咕",睛彩广场舞
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播01" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播01
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播02" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播02
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播03" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播03
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播04" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播04
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008001&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播05" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播05
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008176&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播06" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播06
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008379&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播07" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播07
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010129&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播08" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播08
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010948&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播09" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播09
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播10" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播10
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000031494&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播11" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播11
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000000097&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播12" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播12
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002019&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播13" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播13
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002809&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播14" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播14
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000003915&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播15" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播15
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000004193&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播16" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播16
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005837&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播17" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播17
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006077&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播18" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播18
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006658&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播19" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播19
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000009788&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播20" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播20
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000010833&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播21" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播21
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011297&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播22" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播22
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011518&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播23" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播23
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012558&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播24" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播24
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012616&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播25" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播25
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015470&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播26" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播26
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015560&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播27" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播27
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000019839&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播28" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播28
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000021904&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播29" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播29
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000023434&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播30" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播30
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000025380&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播31" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播31
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000027691&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播32" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播32
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011518&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播33" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播33
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011519&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播34" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播34
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011520&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播35" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播35
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011521&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播36" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播36
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011522&livemode=1&stbId=iptv
+#EXTINF:-1 tvg-name="咪咕直播37" tvg-logo="https://epg.112114.xyz/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="咪咕赛事",咪咕直播37
+http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000031669&livemode=1&stbId=iptv
