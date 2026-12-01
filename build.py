@@ -3,18 +3,21 @@
 
     python build.py                          生成列表
     python build.py --check                  生成列表，再检查全部频道
-    python build.py --check --ip 39.135.122.177 睛彩竞技 咪咕直播01
+    python build.py --check --ip 39.135.122.179 睛彩竞技 咪咕直播01
                                              用指定的 CDN IP 只查这两个台
+    python build.py --find-ip                查自己网络该用哪个 CDN IP（不生成列表）
 
 检查不依赖本机的 hosts：脚本先向 gslbserv 要播放地址，再直接连移动 CDN 的 IP 取清单和最新一个分片。
 要在国内网络下跑；只用 Python 标准库，不走系统代理。
 """
 import argparse
 import http.client
+import json
 import os
 import sys
 import time
 import urllib.parse
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -23,6 +26,10 @@ URL = ('http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Content
        '&livemode=1&stbId=iptv')
 CDN_IP = '39.135.122.182'
 UA = 'okhttp/4.12.0'
+# gslbserv 跳转到的域名。权威 DNS 只对移动用户给出真实地址，联通、电信等其他网络一律给 1.1.1.1
+CACHE_HOST = 'cache.ott.fifalive.itv.cmvideo.cn'
+# 咪咕的移动 CDN 域名。对其他网络的用户，会解析到移动专门服务“异网”用户的节点（CNAME 里带 cmforyw）
+CDN_DOMAIN = 'base-v4v6-cm-miguvideo.e.cdn.chinamobile.com'
 
 
 def load():
@@ -110,15 +117,80 @@ def check(ch, ip):
     return ok, msg
 
 
+def doh(name):
+    """用阿里 DNS（DoH，直连不走代理）查 A 记录。阿里 DNS 按发起查询的 IP 给结果，相当于用自己网络的身份去查。"""
+    url = 'https://dns.alidns.com/resolve?name=%s&type=1' % name
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    req = urllib.request.Request(url, headers={'Accept': 'application/dns-json'})
+    with opener.open(req, timeout=10) as resp:
+        answer = json.load(resp).get('Answer', [])
+    return [a['data'] for a in answer if a.get('type') == 1]
+
+
+def speed(ch, ip, loc):
+    """从指定 IP 取一次清单和倒数第二个分片（最多 8 MB），返回 (能不能播, Mbps, 说明)。
+    不用最新分片：它可能还在生成，第一个去取的要等，测出来偏慢。"""
+    t = time.time()
+    status, _, body = get(loc, ip)
+    text = body.decode('utf-8', 'replace')
+    uris = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith('#')]
+    if status != 200 or not uris:
+        return False, 0, '清单 %s' % status
+    seg = uris[-2] if len(uris) > 1 else uris[-1]
+    status, _, data = get(urllib.parse.urljoin(loc, seg), ip, limit=8 * 1024 * 1024)
+    dt = time.time() - t
+    if status != 200 or data[:1] != b'G':
+        return False, 0, '分片 %s' % status
+    mbps = len(data) * 8 / 1e6 / dt
+    return True, mbps, '%.1f 秒取到 %.1f MB' % (dt, len(data) / 1e6)
+
+
+def find_ip(rows):
+    print('用阿里 DNS 按本机网络查询（开着代理时，要让 dns.alidns.com 直连，否则查到的是代理节点那边的结果）')
+    direct = [ip for ip in doh(CACHE_HOST) if not ip.startswith('1.1.1.')]
+    if direct:
+        print('%s 在你的网络能直接解析到移动 CDN：%s' % (CACHE_HOST, '、'.join(direct)))
+        print('一般是移动宽带或移动手机网络，不用设置 hosts。下面照样测一下速度。')
+    else:
+        print('%s 被解析成 1.1.1.1（非移动网络都这样），需要设置 hosts。' % CACHE_HOST)
+    cands = list(dict.fromkeys(direct + doh(CDN_DOMAIN))) or [CDN_IP]
+    # 用 4K 台测速，码率最高（约 31 Mbps）
+    ch = next((r for r in rows if '4K' in r['name']), rows[0])
+    status, loc, _ = get(URL.format(cid=ch['cid']))
+    if not loc:
+        sys.exit('gslbserv 返回 %s，取不到播放地址' % status)
+    loc = urllib.parse.urljoin(URL, loc)
+    print('候选 IP %d 个，用“%s”逐个测速：' % (len(cands), ch['name']))
+    results = []
+    for ip in cands:  # 一个一个测，别同时打太多请求
+        try:
+            ok, mbps, msg = speed(ch, ip, loc)
+        except OSError as e:
+            ok, mbps, msg = False, 0, '%s %s' % (type(e).__name__, e)
+        results.append((ok, mbps, ip))
+        print('  %-16s %s' % (ip, ('%.0f Mbps（%s）' % (mbps, msg)) if ok else '不能用：' + msg))
+    good = sorted((r for r in results if r[0]), key=lambda r: -r[1])
+    if not good:
+        sys.exit('候选 IP 都不能用。可以换个时间再试，或用 --check --ip 试 README 里列的其他 IP。')
+    best = good[0][2]
+    print('\n推荐（最快的那个）：\n  %s %s' % (best, CACHE_HOST))
+    if good[0][1] < 40:
+        print('提示：4K 台约 31 Mbps，最快的也不到 40 Mbps，看 4K 可能会卡；单次测速有波动，可以多测几次。')
+
+
 def main():
     ap = argparse.ArgumentParser(description='生成咪咕直播列表，并可检查频道')
     ap.add_argument('--check', action='store_true', help='检查频道能不能播')
     ap.add_argument('--ip', default=CDN_IP, help='检查时直连的移动 CDN IP，默认 %s' % CDN_IP)
+    ap.add_argument('--find-ip', action='store_true', help='查自己网络该用哪个 CDN IP，并逐个测速')
     ap.add_argument('names', nargs='*', help='只检查这几个台')
     args = ap.parse_args()
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8')
     rows = load()
+    if args.find_ip:
+        find_ip(rows)
+        return
     build(rows)
     if not args.check:
         return
